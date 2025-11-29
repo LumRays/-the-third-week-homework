@@ -11,7 +11,95 @@ void print_arr(int arr[],int len)
 
 }
 
+int is_leap_year(int n)
+{
+	if (n % 4 == 0 && n % 100 != 0 || n % 400 == 0)
+	{
+		return 1;
+	}
+	else
+	{
+		return 0;
+	}
+}
+int main()
+{
+	int year;
+	while (scanf("%d", &year) != EOF)
+	{
+		int ret = is_leap_year(year);
+		if (ret == 1)
+		{
+			printf("%d是闰年", year);
+		}
+		else
+		{
+			printf("%d不是闰年", year);
+		}
+	}
+	return 0;
+}
 
+
+
+
+
+
+
+
+
+int main5()
+{
+	int n;
+	while (scanf("%d", &n) != EOF)
+	{
+		for (int i = 0; i < n; i++)
+		{
+			for (int j = 0; j < n; j++)
+			{
+				if (i == j || i + j == n - 1)
+				{
+					printf("*");
+				}
+				else
+				{
+					printf(" ");
+				}
+			}
+			printf("\n");
+		}
+	}
+	return 0;
+}
+
+
+int main4()
+{
+	int n;
+	while (scanf("%d", &n) != EOF)
+	{
+		for (int i = 0; i < n; i++)
+		{
+			for (int j = 0; j < n; j++)
+			{
+				if (i == 0 || i == n - 1)
+				{
+					printf("* ");
+				}
+				else if (j == 0 || j == n - 1)
+				{
+					printf("* ");
+				}
+				else
+				{
+					printf("  ");
+				}
+			}
+			printf("\n");
+		}
+	}
+	return 0;
+}
 
 
 
