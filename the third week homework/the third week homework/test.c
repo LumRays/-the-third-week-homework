@@ -1,5 +1,124 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include<stdio.h>
+
+void print_arr(int arr[],int len)
+{
+	for (int i = 0; i < len; i++)
+	{
+		printf("%d ", arr[i]);
+	}
+	printf("\n");
+
+}
+
+
+
+
+
+
+
+
+
+
+//int main()
+//{
+//	int n, m;
+//	scanf("%d %d", &n, &m);
+//	int arr[n][m];
+//	for (int i = 0; i < n; i++)
+//	{
+//		for (int j = 0; j < m; j++)
+//		{
+//			scanf("%d ", &arr[i][j]);
+//		}
+//	}
+//	for (int i = 0; i < m; i++)
+//	{
+//		for (int j = 0; j < n; j++)
+//		{
+//			printf("%d ", arr[j][i]);
+//		}
+//		printf("\n");
+//	}
+//	return 0;
+//}
+
+
+
+
+
+
+int main3()
+{
+	int arr[10];
+	int len = 10;
+	for (int i = 0; i < 10; i++)
+	{
+		scanf("%d ", &arr[i]);
+	}
+	for (int i = 9; i >= 0; i--)
+	{
+		printf("%d ", arr[i]);
+	}
+	return 0;
+}
+
+
+
+
+int main2()
+{
+	int arr[10];
+	int len = 10;
+	for (int i = 0; i < 10; i++)
+	{
+		scanf("%d ", &arr[i]);
+	}
+	print_arr(arr, len);
+	double ret = 0.0;
+	int sum = 0;
+	for (int i = 0; i < 10; i++)
+	{
+		sum += arr[i];
+		ret =sum / 10.0;
+	}
+	printf("%f\n", ret);
+	return 0;
+}
+
+int main1()
+{
+	int arr1[] = {1,2,3,4,5};
+	int arr2[] = {6,7,8,9,10};
+	int len1 = sizeof(arr1) / sizeof(arr1[0]);
+	int len2 = sizeof(arr2) / sizeof(arr2[0]);
+	printf("交换之前:\n");
+	print_arr(arr1, len1);
+	print_arr(arr2, len2);
+	for (int i = 0; i < len1; i++)
+	{
+		int tmp = arr1[i];
+		arr1[i] = arr2[i];
+		arr2[i] = tmp;
+	}
+	printf("交换之后：\n");
+	print_arr(arr1, len1);
+	print_arr(arr2, len2);
+	return 0;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
 //int main()
 //{
 //	int num = 0;
@@ -69,14 +188,14 @@
 //	return 0;
 //}//基本是看讲解的
 
-int main()
-{
-	for (int i = 1; i <= 100; i++)
-	{
-		if (i % 3 == 0)
-		{
-			printf("%d ", i);
-		}
-	}
-	return 0;
-}
+//int main()
+//{
+//	for (int i = 1; i <= 100; i++)
+//	{
+//		if (i % 3 == 0)
+//		{
+//			printf("%d ", i);
+//		}
+//	}
+//	return 0;
+//}
